@@ -2684,8 +2684,8 @@ html,body{max-width:100%;overflow-x:hidden}button,a,input,select{touch-action:ma
 <script>
 /* ===== V6.9 · Supabase central e catálogo restrito ===== */
 (function(){
-  const API='https://ntudlkodpohnveydjikv.supabase.co/functions/v1/library-api';
-  const OWNER_ADMIN_API='https://ntudlkodpohnveydjikv.supabase.co/functions/v1/library-owner-admin';
+  const API='https://fjdzvizqntcunqmjhput.supabase.co/functions/v1/library-api';
+  const OWNER_ADMIN_API='https://fjdzvizqntcunqmjhput.supabase.co/functions/v1/library-owner-admin';
   const TOKEN_KEY='bmlSessionNewDatabaseV111';
   const OFFLINE_SNAPSHOT_KEY='gastaoPublicCatalogOfflineV61';
   const PROFILE_ICON="<svg class=\"profile-person-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"3.4\"/><path d=\"M5.5 20c.7-4 3.2-6 6.5-6s5.8 2 6.5 6\"/></svg>";
@@ -2980,7 +2980,7 @@ html,body{max-width:100%;overflow-x:hidden}button,a,input,select{touch-action:ma
 
 <script id="v52-live-sync">
 (function(){
-  const API='https://ntudlkodpohnveydjikv.supabase.co/functions/v1/library-api';
+  const API='https://fjdzvizqntcunqmjhput.supabase.co/functions/v1/library-api';
   const TOKEN_KEY='bmlSessionNewDatabaseV111';
   let syncing=false;
   let lastOpenBookKey='';
@@ -3071,7 +3071,7 @@ html,body{max-width:100%;overflow-x:hidden}button,a,input,select{touch-action:ma
 <script id="school-accounts-v62">
 /* Cadastro público cria somente leitores; apenas o proprietário atribui cargos. */
 (function(){
- const API='https://ntudlkodpohnveydjikv.supabase.co/functions/v1/library-api';
+ const API='https://fjdzvizqntcunqmjhput.supabase.co/functions/v1/library-api';
  const TOKEN='bmlSessionNewDatabaseV111';
  const escapeText=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  async function request(path,data){
@@ -3125,7 +3125,7 @@ html,body{max-width:100%;overflow-x:hidden}button,a,input,select{touch-action:ma
  };
   // Cadastro publico: conta nova e SEMPRE leitor, liberada imediatamente sem confirmação por e-mail.
   // A funcao de cadastro nao muda a senha de uma conta preexistente.
-  const PUBLIC_SIGNUP='https://ntudlkodpohnveydjikv.supabase.co/functions/v1/library-api/signup';
+  const PUBLIC_SIGNUP='https://fjdzvizqntcunqmjhput.supabase.co/functions/v1/library-api/signup';
   const screen=document.getElementById('authModal');
   screen.addEventListener('click',event=>{
     if(document.documentElement.classList.contains('library-locked')&&event.target===screen){event.preventDefault();event.stopImmediatePropagation()}
@@ -3427,7 +3427,7 @@ html,body{max-width:100%;overflow-x:hidden}button,a,input,select{touch-action:ma
 </style>
 <script id="monteiro-v86-central-original-covers">
 (function(){
- const COVER_API='https://ntudlkodpohnveydjikv.supabase.co/functions/v1/library-api/cover';
+ const COVER_API='https://fjdzvizqntcunqmjhput.supabase.co/functions/v1/library-api/cover';
  const LOCAL='monteiroCentralCoverV86';
  const RECREATED={"a caminhada de um lider operario|roberto ribeiro":"covers/recriados/a-caminhada-de-um-lider-operario.svg","a filha do maquinista|rosana rios":"covers/recriados/a-filha-do-maquinista.svg","a grande pedra de historias|diana wynne jones":"covers/recriados/a-grande-pedra-de-historias.svg","ele nunca ja nem se lembra|jose paulo paes":"covers/recriados/ele-nunca-ja-nem-se-lembra.svg","estrada da vida inteira|roseana murray":"covers/recriados/estrada-da-vida-inteira.svg","jogos de corrida de luta e de bola|heinrich meusel":"covers/recriados/jogos-de-corrida-de-luta-e-de-bola.svg","mancadas nossas|silas leite de almeida":"covers/recriados/mancadas-nossas.svg","mas as coisas findas muito mais que lindas|carlos drummond de andrade":"covers/recriados/mas-as-coisas-findas-muito-mais-que-lindas.svg","na marcacao da ideia do juizo da pena|augusto dos anjos":"covers/recriados/na-marcacao-da-ideia-do-juizo-da-pena.svg","nao perdas|fernando pessoa":"covers/recriados/nao-perdas.svg","o brasil e as cobras na historia do butantan|almanaque cultural butantan":"covers/recriados/o-brasil-e-as-cobras-na-historia-do-butantan.svg","o maior manifesto|paulo leminski":"covers/recriados/o-maior-manifesto.svg","poesia brejeira de hoje|jotanes":"covers/recriados/poesia-brejeira-de-hoje.svg","relatos narrados|carlos drummond de andrade":"covers/recriados/relatos-narrados.svg","rios do meu tempo|narciso duraes":"covers/recriados/rios-do-meu-tempo.svg","rumula na terra do boi|monteiro lobato":"covers/recriados/rumula-na-terra-do-boi.svg","sertao bruto e romantico|clecio nogueira lima":"covers/recriados/sertao-bruto-e-romantico.svg","triste horizonte|carlos drummond de andrade":"covers/recriados/triste-horizonte.svg","uma noite de recordacoes|adalgimar gomes goncalves":"covers/recriados/uma-noite-de-recordacoes.svg","vai vai balao|cecilia meireles":"covers/recriados/vai-vai-balao.svg","relembro tramas de familia|bibi da pieve":"covers/recriados/relembro-tramas-de-familia.svg"};
  const recreatedFor=g=>RECREATED[g?.key]||'';
